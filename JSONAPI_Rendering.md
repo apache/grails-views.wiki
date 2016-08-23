@@ -35,7 +35,7 @@ model {
     List<Market> markets
 }
 
-json jsonapi.render(widget, [included: [widgetProducer, markets])
+json jsonapi.render(widget, [included: [widgetProducer, markets]])
 ```
 
 ## Support for Meta Objects
