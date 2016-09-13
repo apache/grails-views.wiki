@@ -14,19 +14,29 @@ See [http://jsonapi.org](http://jsonapi.org).
 # Errors
 Error handling implemented via [http://jsonapi.org/format/#errors](http://jsonapi.org/format/#errors)
 
-```{
+```
+{
     "errors":[
         {
-            "object":"grails.example.Article",
-            "field":"title",
-            "rejected-value":"",
-            "message":"Property [title] of class [class grails.example.Article] cannot be blank"
+            "code":"blank",
+            "detail":"Property [title] of class [class grails.example.Article] cannot be blank",
+            "source":{
+                "object":"grails.example.Article",
+                "field":"title",
+                "rejectedValue":"",
+                "bindingError":false
+            }
         },
         {
-            "object":"grails.example.Article",
-            "field":"author",
-            "rejected-value":null,
-            "message":"Property [author] of class [class grails.example.Article] cannot be null"
+            "code":"nullable",
+            "detail":"Property [author] of class [class grails.example.Article] cannot be null",
+            "source":{
+                "object":"grails.example.Article",
+                "field":"author",
+                "rejectedValue":null,
+                "bindingError":false
+            }
         }
     ]
-}```
+}
+```
