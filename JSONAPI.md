@@ -11,7 +11,7 @@ See [http://jsonapi.org](http://jsonapi.org).
 ## Handling JSONAPI
 [[Handling JSONAPI formatted data|JSONAPI_Incoming]]
 
-# Errors
+## Errors
 Error handling implemented via [http://jsonapi.org/format/#errors](http://jsonapi.org/format/#errors)
 
 ```
