@@ -14,7 +14,7 @@ See [http://jsonapi.org](http://jsonapi.org).
 ## Errors
 Error handling implemented via [http://jsonapi.org/format/#errors](http://jsonapi.org/format/#errors)
 
-```
+```json
 {
     "errors":[
         {
@@ -38,5 +38,34 @@ Error handling implemented via [http://jsonapi.org/format/#errors](http://jsonap
             }
         }
     ]
+}
+```
+
+#Links
+Support for top-level links including related associations
+```json
+{  
+    "data":{  
+        "type":"article",
+        "id":"1",
+        "attributes":{  
+            "title":"Save the Gumbo",
+            "version":0
+        },
+        "relationships":{  
+            "author":{  
+                "data":{  
+                    "type":"person",
+                    "id":"1"
+                }
+            }
+        }
+    },
+    "links":{  
+        "self":"/articles?id=1",
+        "related":{  
+            "href":"/people?id=1"
+        }
+    }
 }
 ```
