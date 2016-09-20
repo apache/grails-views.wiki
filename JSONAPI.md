@@ -41,7 +41,7 @@ Error handling implemented via [http://jsonapi.org/format/#errors](http://jsonap
 }
 ```
 
-#Links
+## Links
 Support for top-level links including related associations
 ```json
 {  
