@@ -10,7 +10,7 @@
 ```json jsonapi.render([data: widget, exposeJsonApiObject: true])```
 
 ##Error Handling:
-json jsonapi.render(widget)
+json jsonapi.render(widget) 
 http://jsonapi.org/format/#errors
 
 * Automatic error handling with Validation Errors
